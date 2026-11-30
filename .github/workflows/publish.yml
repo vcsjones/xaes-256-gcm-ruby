@@ -34,7 +34,7 @@ jobs:
         run: bundle install --no-color
 
       - name: Publish to RubyGems
-        uses: rubygems/release-gem@5c53f5308233b7c0f47411f0471b3faae6fa57b2
+        uses: rubygems/release-gem@2654a0fe0dc39725c07fe84d7fe863a084f2424e
 
       - name: Artifact attestation
         uses: actions/attest-build-provenance@v4
